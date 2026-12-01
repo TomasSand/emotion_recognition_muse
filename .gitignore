@@ -1,0 +1,21 @@
+# Whitelist: nothing is tracked unless listed here, so that participant data,
+# derived datasets and trained models can never be committed by mistake.
+*
+!*/
+
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/main.py
+!/main_real_time.py
+!/analisi.py
+!/src/**/*.py
+!/src_real_time/**/*.py
+!/GUI/*.maxpat
+
+.venv/
+
+# Unused third-party utilities
+src/utils/preprocessing.py
+src/utils/signals.py
+src/utils/channels.py
